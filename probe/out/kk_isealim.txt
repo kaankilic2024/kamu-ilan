@@ -1,0 +1,1 @@
+ERR ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'isealimkariyerkapisi.cbiko.gov.tr\', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=\'isealimkariyerkapisi.cbiko.gov.tr\', port=443): Failed to resolve \'isealimkariyerkapisi.cbiko.gov.tr\' ([Errno -2] Name or service not known)"))'))

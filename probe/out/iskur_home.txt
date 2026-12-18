@@ -1,0 +1,1303 @@
+STATUS 200
+URL https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx
+CT text/html; charset=utf-8
+
+
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>
+	Türkiye İş Kurumu - Açık İş İlanları
+</title><meta http-equiv="Content-Type" content="text/html;charset=utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /></head>
+<body>
+    <form method="post" action="./AcikIsIlanAra.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZHLPux4K3ZFOoHq9iEU6HeTBvzpMC8BN9dWhEi-Ve-rG19hLHQ2&amp;t=639319675518729781" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+
+            function YerChanged()
+            {
+                //alert('1');
+                //alert('ctl04_ctlCalismaYeri - ctl04_ctlUlke - ctl04_ctlIl - ctl04_ctlIlce');
+
+                var yer = document.getElementById('ctl04_ctlCalismaYeri') ;
+                //alert(yer);
+                var ulke = document.getElementById('ctl04_ctlUlke') ;
+                var sehir = document.getElementById('ctl04_ctlIl') ;
+                var ilce = document.getElementById('ctl04_ctlIlce') ;
+                var turkiye = 8 ;
+                
+                if(yer.value == '1')
+                {
+                    ulke.selectedIndex = 0;
+                    ulke.disabled = true;
+                    var ind=0;
+                    for ( ; ind<ulke.options.length; ind++ )
+                        if(ulke.options[ind].value == turkiye) //turkiye
+                        {  ulke.options[ind].selected = true; break; }
+                    sehir.disabled = false;
+                    sehir.selectedIndex = 0;
+                    ilce.disabled = false;
+                    ilce.selectedIndex = 0;
+                }
+                else if(yer.value == '0')
+                {
+                    ulke.disabled = false;
+                    ulke.selectedIndex = 0;
+                    sehir.disabled = true;
+                    sehir.selectedIndex = 0;
+                    ilce.disabled = true;
+                    ilce.selectedIndex = 0;
+                }
+                else
+                {
+                    ulke.selectedIndex = 0;
+                    ulke.disabled = true;
+                    sehir.selectedIndex = 0;
+                    sehir.disabled = true;
+                    ilce.disabled = true;
+                    ilce.selectedIndex = 0;
+                }
+            }
+            function UlkeChanged()
+            {
+                var yer = document.getElementById('ctl04_ctlCalismaYeri') ;
+                var ulke = document.getElementById('ctl04_ctlUlke') ;
+                var sehir = document.getElementById('ctl04_ctlIl') ;
+                var ilce = document.getElementById('ctl04_ctlIlce') ;
+                var turkiye = 8 ;
+                
+                if(yer.value == '1')
+                {
+                    ulke.selectedIndex = 0;
+                    ulke.disabled = true;
+                    var ind=0;
+                    for ( ; ind<ulke.options.length; ind++ )
+                        if(ulke.options[ind].value == turkiye) //turkiye
+                        {  ulke.options[ind].selected = true; break; }
+                }
+                else if(yer.value == '0')
+                {
+                    ulke.disabled = false;
+                    if(ulke.value == turkiye)
+                    {  alert('Türkiye seçilemez.'); ulke.selectedIndex = 0;   }
+                }
+                else
+                {
+                    ulke.selectedIndex = 0;
+                    ulke.disabled = true;
+                    sehir.selectedIndex = 0;
+                    sehir.disabled = true;
+                    ilce.disabled = true;
+                    ilce.selectedIndex = 0;
+                }
+            }
+            //]]>
+</script>
+
+<script type="text/javascript" src="/ajaxpro/prototype.ashx"></script>
+<script type="text/javascript" src="/ajaxpro/core.ashx"></script>
+<script type="text/javascript" src="/ajaxpro/converter.ashx"></script>
+<script type="text/javascript" src="/ajaxpro/Iskur.Shared.Web.Controls.General.ListBoxes.IskurAjaxParameterComboBox,Iskur.Shared.ashx"></script>
+
+<script src="/WebResource.axd?d=4Z8fsCksghgAVVYZWikO6QQSLX0U6AUAHC_SLC3szY5c-jk1XMe1Bye5Pvj-r3myt-nIsGvMmdjnQK3o_ACpTRRVYkW5wvDjTmGaargR5MXPAQr5qdQdu9G1pFto7lC3z1_hkw2&amp;t=639331381520000000" type="text/javascript"></script>
+<script src="/WebResource.axd?d=dRiBGPdejDvRSZACHjQpqAQQI20lDOB-ssxlk5KRHWf0QqCclrkyP6FmB3oUhZOFWce8WSR2llbUyecg36gr8hktKu_U2JMdSRQToXDhxoneorphKnt7gC-8WdjAyhsyutc2Yw2&amp;t=639331381520000000" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+
+
+var fname = "Türkiye İş Kurumu - Açık İş İlanları";
+
+var timeToExpire ;
+var intervalTime ;
+var shouldTimeOut ;
+var timeOut;
+var header = false;
+
+function getDestinationWindow()
+{
+    var destinationWindow;
+    if( window.parent)
+        destinationWindow = window.parent ;
+    else if( window.opener)
+        destinationWindow = window.opener ;
+    else if( window.top )
+        destinationWindow = window.top ;
+
+    return destinationWindow;
+}
+
+function getScriptingWindow()
+{
+    var scriptingWindow = window;
+    var destinationWindow = getDestinationWindow();
+    if(destinationWindow)
+    {
+        if(destinationWindow.callTimeOutMessage)
+        {
+            if(destinationWindow.getScriptingWindow)
+            {
+                scriptingWindow = destinationWindow.getScriptingWindow;
+            }
+        }
+    }
+    
+    return scriptingWindow;
+}
+
+function Uzat()
+{
+    var scriptingWindow = getDestinationWindow();
+
+    if(scriptingWindow && scriptingWindow.Uzat && window != scriptingWindow)
+        scriptingWindow.Uzat();
+    else if(header == true)
+    {
+        clearTimeout(timeOut);
+        timeToExpire = 0;
+        timeOut = setTimeout("callTimeOutMessage();",10000);
+    }
+}
+
+
+
+//]]>
+</script>
+
+<script src="/Misc/Js/MessageBoxAjaxExtesions.js" type="text/javascript"></script>
+<script src="/WebResource.axd?d=E1kycqiRljbjMUX9Ih7CexhbUUiwYtZRuack6RK2VYQO-lNLY6jXwIlM1J6oixhujUVK1bbxIaUVswsJOus-6ka5ytahUKKHE_WbvsW0DdgCQNIHUmwvbGtig-RIkZ9QpTYrup8jO-enHFgXGOR4e9atSBE1&amp;t=639331381520000000" type="text/javascript"></script>
+<script src="/Misc/Js/MessageBox.js" type="text/javascript"></script>
+<script src="/WebResource.axd?d=0Hq-3ai5RY-vv1wU1un-XoTbFuL9yjGTTZrERANEvXdw_wjIHf9ypuV4QamRN0bLgEbLXrYuCjYzWx6AgvvGA9YBDncouthH-axW5vi3OC6hJGAC17s5NOajBGuG156dIW6H9_udZhnubs9SOfqbAQViDCT890VUXBLhUmTbY-WUuuv20&amp;t=639331384040000000" type="text/javascript"></script>
+<script src="/WebResource.axd?d=uNFXZB0hwRoqcQyXUVObTY-6VNaMHkl21T5bQEVcaPA_vXPxtvpNidKeWkAByw1PpGulQ7Ci8EAHEV7GGMQDlPkdF8HF6VQAV5wGAWg5oyZzNzlYjadk-S6LxqxojmnsQGmkt2YbucQi12pZu9n10-Tz71jSQtKjkF9rw-Pu2NkN-GMG0&amp;t=639331381520000000" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=1HpV3OVB0CaEXoaafcqmhvHaonTamf33Mevpio93agSg7DcrBSIbEu4AW7ZZZZcFT-CyLWFDtOeM_igBgaVLAstKNfFM9Sc1lhXNGEA2shBInyJ93FtAZoqwBeuiHSEKf64w4w2&amp;t=3a94bf76" type="text/javascript"></script>
+<script src="/WebResource.axd?d=AGSrmhMchTqHskf9OTMJ2-CHIuPXYXkRQwpx2op-2S9uECGN2byIe4zGlj5IbmOoSTpKVMVs4UuMq26S-BDRCQ26rYtXSVyALTzx9mqA8KeWRR7PZc62owjpGcj8AYjseP0SpGFeTvJlxenCPyFgKNXNjAo1&amp;t=639331381520000000" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=uHIkleVeDJf4xS50Krz-yOtXKuhQAhHhU2IvAWkL9DX3bos6J-QrzOW0dThQKGCdnaqpBAB2CuVBgjivsA_Bl_NFrP_HNwpIcD221WBnqF4xWcTsUfegD95fV9DDIFJ6bssRHBW-NxxLjl67HyMCiaqc7lY1&amp;t=1aa034c7" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=Jw6tUGWnA15YEa3ai3FadEv3x6fcqNb7R3Cgtaa8J3-3WfrAtbWI5OrbdcIK7ctzuEdZ-fP-qSfdLWe1N_zqENihgZy8491tikUECFQBX_J4VvusPeRT3CaPjj4gcwBixS3xmFBBZCDDnxsG3_7v2QG2ipc1&amp;t=1aa034c7" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;activateWaitDialog();
+return true;
+}
+//]]>
+</script>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="54868364" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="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" />
+</div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl04$pageScriptManager', 'form1', ['tctl04$updatePanelGeneralContainer','','tctl04$ctlPageTop$ucUserLogin$upUserLogin',''], [], [], 90, '');
+//]]>
+</script>
+
+
+<div id="ctl04_updatePanelGeneralContainer">
+	
+        <div id="ctl04_ctlMessageBox_divContainer" class="messagebox" name="divContainer">
+    <div class="messagebox-inner">
+        <div class="messagebox-text">
+            <div id="ctl04_ctlMessageBox_divContainerInner" class="alert">
+                <button id="ctl04_ctlMessageBox_messageBoxCloseButton" type="button" class="close" style="display:none;" onClick="MessageBox_ctl04_ctlMessageBox_divContainer.StopTheTimer();">&times;</button>
+                
+                <span id="ctl04_ctlMessageBox_lblMessage" style="font-weight:bold;"></span>
+                <br />
+                <br />
+                <span id="ctl04_ctlMessageBox_btnClose" style="cursor: pointer;" class="btn btn-small" onClick="MessageBox_ctl04_ctlMessageBox_divContainer.StopTheTimer();">Tamam</span>
+            </div>
+        </div>
+    </div>
+    <div id="ctl04_ctlMessageBox_divMessageBoxContainerBack" class="messagebox-back"></div>
+</div>
+    
+</div>
+
+
+
+<link href="/Assets/css/iskur.portal.override.min.css?v=202602191725" rel="stylesheet" />
+<link href="/Assets/css/bootstrap.min.css" rel="stylesheet" />
+<link href="/Assets/css/bootstrap-responsive.min.css" rel="stylesheet" />
+<link href="/Assets/css/bootstrap.override.min.css?v=202602191725" rel="stylesheet" />
+<link href="/Assets/css/bootstrap-switch.min.css" rel="stylesheet" />
+<link href="/Assets/css/jquery-ui.min.css" rel="stylesheet" />
+<link href="/Assets/css/select2.min.css" rel="stylesheet" />
+<link href="/Assets/css/select2-bootstrap.min.css" rel="stylesheet" />
+<link href="/Assets/css/iskur.portal.shared.min.css?v=202602191725" rel="stylesheet" />
+<link href="/Assets/font-awesome/7.2.0/css/all.min.css" rel="stylesheet" />
+<link href="/Assets/css/fontawesome.override.css?v=202602191725" rel="stylesheet" />
+<link href="/Assets/css/toastr.min.css" rel="stylesheet" />
+<link href="/Assets/packages/chosen-multiselect/chosen.css" rel="stylesheet" />
+<link href="/Assets/css/iskur-icon-pack.css" rel="stylesheet" />
+<!--[if IE 7]>
+    <link rel="stylesheet" href="/Assets/css/iskur.portal.ie7.min.css?v=202602191725" type="text/css" media="screen" />
+    <link rel="stylesheet" href="/Assets/font-awesome/css/font-awesome-ie7.min.css?v=202602191725">
+    <![endif]-->
+<script src="/Assets/js/jquery-1.11.0.min.js" type="text/javascript"></script>
+<!--[if lt IE 9]><script src="/Assets/js/html5shiv.js" type="text/javascript"></script><![endif]-->
+<script src="/Assets/js/jquery-ui-1.10.4.custom.min.js" type="text/javascript"></script>
+<script src="/Assets/js/jquery.maskedinput.min.js" type="text/javascript"></script>
+<script src="/Assets/js/bootstrap.min.js" type="text/javascript"></script>
+<script src="/Assets/js/select2.js" type="text/javascript"></script>
+<script src="/Assets/js/select2_locale_tr.js" type="text/javascript"></script>
+<script src="/Assets/js/bootstrap-switch.min.js" type="text/javascript"></script>
+<script src="/Assets/js/iskur.portal.shared.js?v=202602191725" type="text/javascript"></script>
+<script src="/Assets/js/iskur-domainsetter.js" type="text/javascript"></script>
+<script src="/Assets/js/toastr.min.js" type="text/javascript"></script>
+<script src="/Assets/packages/chosen-multiselect/chosen.jquery.js" type="text/javascript"></script>
+
+
+<!-- Google Analytics [Start] - [Bu Kod sadece prodda olacak. Esitleme yapmayınız! 2016-10-03 Caglar D.] -->
+<script>(function (i, s, o, g, r, a, m) {i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {(i[r].q = i[r].q || []).push(arguments)}, i[r].l = 1 * new Date(); a = s.createElement(o),m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)})(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');ga('create', 'UA-127495131-1', 'auto');ga('send', 'pageview');</script>
+<!-- /Google Analytics [End] -->
+
+<!-- Yandex Metrica [Start] - [Bu Kod sadece prodda olacak. Esitleme yapmayınız! 2023-03-22 Caglar D.] -->
+<script type='text/javascript'>(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');ym(92907703, 'init', {clickmap:true,trackLinks:true,accurateTrackBounce:true});</script><noscript><div><img src='https://mc.yandex.ru/watch/92907703' style='position:absolute; left:-9999px;' alt='' /></div></noscript>
+<!-- /Yandex Metrica [End] -->
+
+
+
+<script type="text/javascript">
+    function setGenisEkran() { try { $("#div-container").attr("class", "container-fluid"); $("#div-row").attr("class", "row-fluid"); createCookie("iskurPortalEkran", "genis", 10); $("#div-ekran-ayari").text(" (Geniş)"); } catch (err) { alert(err.message); } return true; }
+    function setNormalEkran() { try { $("#div-container").attr("class", "container"); $("#div-row").attr("class", "row"); createCookie("iskurPortalEkran", "normal", 10); $("#div-ekran-ayari").text(" (Normal)"); } catch (err) { alert(err.message); } return true; }
+    function initEkran() { if (getCookie("iskurPortalEkran") == "genis") setGenisEkran(); else setNormalEkran(); }
+    $(function () { try { initEkran(); } catch (err) { } });
+</script>
+
+<div class="navbar navbar-fixed-top">
+    <div class="navbar-inner">
+        <div class="container">
+            <button type="button" class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+                <span class="fa-solid fa-bars"></span>
+            </button>
+            <a class="brand"><span id="ctl04_ctlPageTop_lblEsube">İŞKUR E-ŞUBE</span></a>
+           
+            <div class="nav-collapse collapse">
+                <div id="divAnasayfa">
+                    <ul class="nav">
+                        <li><a href="/" id="ctl04_ctlPageTop_hrefAnasayfa"><i class="fa-solid fa-house"></i>&nbsp;<span id="ctl04_ctlPageTop_lblAnasayfaLinkText">Anasayfa</span></a></li>
+                        
+                    </ul>
+                </div>
+                
+<link href="/Assets/css/iskur.menu.css?v=1.1.3" rel="stylesheet" />
+<script src="/Assets/js/iskur.menu.js?v=1.1.3" type="text/javascript"></script>
+
+<div id="ctl04_ctlPageTop_ctlMenu_divMenu_ctlMenu"></div>
+<input type="hidden" name="ctl04$ctlPageTop$ctlMenu$hdnMenuParameters" id="ctl04_ctlPageTop_ctlMenu_hdnMenuParameters" value="ShowHomePage=False&amp;UseDefaultImage=True&amp;AraBirimKodu=&amp;MenuHtmlText=&amp;DefaultIconCss=fa-solid+fa-folder-plus&amp;DefaultSubIconCss=fa-regular+fa-rectangle-list&amp;DefaultHomeURL=%7e%2f&amp;ApplicationCode=PORTAL&amp;MenuHashKey=27cf4881ce85bf8e828186079467a1e4f4a958740fb05055034b46d3fb6ef920" />
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        var menuId = 'ctl04_ctlPageTop_ctlMenu_divMenu_ctlMenu';
+        hizliArama.baslat(menuId);
+
+        if ($('#ctl04_ctlPageTop_ctlMenu_hdnMenuParameters').val().length != 0) {
+            $('#ctl04_ctlPageTop_ctlMenu_divMenu_ctlMenu').html(initializeMenuLoading());
+            $('#ctl04_ctlPageTop_ctlMenu_divMenu_ctlMenu').load('/api/menuapi/createmenu/?ShowHomePage=False&UseDefaultImage=True&AraBirimKodu=&MenuHtmlText=&DefaultIconCss=fa-solid+fa-folder-plus&DefaultSubIconCss=fa-regular+fa-rectangle-list&DefaultHomeURL=%7e%2f&ApplicationCode=PORTAL&MenuHashKey=27cf4881ce85bf8e828186079467a1e4f4a958740fb05055034b46d3fb6ef920', function (response, status, xhr) {
+                if (status == "error") { alert("Menu oluşturulmadı! Lütfen sayfayı yenileyip tekrar deneyiniz."); }
+                else
+                {
+                    initializeMenu();
+                    hizliArama.yenile(menuId);
+                }
+            });
+        }
+
+    });
+</script>
+
+                <div id="ctl04_ctlPageTop_ctlTools_ctlPanel"><ul class="nav"><li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle"><i class="fa-solid fa-shuffle"></i> Kısayollar <b class="caret"></b></a><ul class="dropdown-menu"><li><a href="/UserSignUp.aspx" >Sistem/İş Arayan Üyeliği</a></li><li><a href="/Ortak/IsverenKayit.aspx" >İşveren Üyeliği</a></li><li><a href="/Ortak/BireyselIsverenKayit.aspx" >Ev, Çocuk, Hasta ve Yaşlı Bakım Hizmetleri için Eleman Arayanlar</a></li><li><a href="/Ortak/KullaniciIslemleri/IsverenSorgulama.aspx" >İşveren Olarak Kayıtlı mıyım?</a></li><li><a href="/Isgucu/Cizelgekisidetaydata.xls" target="_blank">İşgücü Çizelgesi Toplu Personel Bildirim Formu</a></li><li><a href="/Belediye.aspx" >Hizmet Noktası Yetkilisi</a></li><li><a href="/CallCenter.aspx" >Çağrı Merkezi Yetkilisi</a></li><li><a href="Javascript:openPopup('http://statik.iskur.gov.tr/yardim.htm');" ><b>Yardım</b></a></li></ul></li></ul></div>
+                <div class="iskur-top-ekranayari">
+                    <ul class="nav">
+                        <li class="dropdown"><a href="#" data-toggle="dropdown" class="dropdown-toggle"><i class="fa-solid fa-expand"></i>&nbsp;Ekran Ayarı<span id="div-ekran-ayari"></span>
+                            <b class="caret"></b></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#" onclick="return setNormalEkran();">Normal</a></li>
+                                <li><a href="#" onclick="return setGenisEkran();">Geniş</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                
+
+                <div id="divTopSearch">
+                    <ul class="nav">
+                        <li>
+                            <a href="#" id="lnkTopSearch"><i class="fa-solid fa-magnifying-glass"></i>&nbsp;Hızlı Arama</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<header class="jumbotron subhead" id="overview">
+    
+    <div id="ctl04_ctlPageTop_pnlBenimSayfamHeader">
+	
+        <div class="container">
+            <div class="row">
+                <div class="span3">
+                    <a href="/">
+                        <img alt="Türkiye İş Kurumu" src="/Assets/img/iskur-kurumsal-logo-bs-production.png" />
+                    </a>
+                </div>
+                <div class="span9 div-center text-right">
+                    <div class="div-center-content pull-right">
+                        <div class="div-center-inner">
+                            
+<script type="text/javascript">
+    function sectionPersonalLogin_onKeyPress(e) {
+        if (e.keyCode == 13) {
+            $('#ctl04_ctlPageTop_ucUserLogin_ctlPersonalLogin').trigger('click');
+            return false;
+        }
+    }
+    function sectionEmployerFirmaAra_onKeyPress(e) {
+        if (e.keyCode == 13) {
+            $('#ctl04_ctlPageTop_ucUserLogin_ctlEmployerFirmaAra').trigger('click');
+            return false;
+        }
+    }
+    function sectionEmployerLogin_onKeyPress(e) {
+        if (e.keyCode == 13) {
+            $('#ctl04_ctlPageTop_ucUserLogin_ctlEmployerLogin').trigger('click');
+            return false;
+        }
+    }
+
+    function secureCredentials() {
+
+    }
+</script>
+
+<div id="ctl04_ctlPageTop_ucUserLogin_divUserLogin">
+    <div id="ctl04_ctlPageTop_ucUserLogin_upUserLogin">
+		
+            
+                    <div class="row">
+                        <a id="ctl04_ctlPageTop_ucUserLogin_ctlPersonalSelector" class="btn btn-small" href="javascript:__doPostBack(&#39;ctl04$ctlPageTop$ucUserLogin$ctlPersonalSelector&#39;,&#39;&#39;)" style="display:inline-block;color:Black;width:170px;"><i class='fa-solid fa-user iskur-top-login-icon'></i> İş Arayan Girişi</a>
+                    </div>
+                    <div class="height-10"></div>
+                    <div class="row">
+                        <a id="ctl04_ctlPageTop_ucUserLogin_ctlEmployerSelector" class="btn btn-small" href="javascript:__doPostBack(&#39;ctl04$ctlPageTop$ucUserLogin$ctlEmployerSelector&#39;,&#39;&#39;)" style="display:inline-block;color:Black;width:170px;"><i class='fa-solid fa-briefcase iskur-top-login-icon'></i> İşveren Girişi   </a>
+                    </div>
+                
+        
+	</div>
+</div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+</div>
+</header>
+
+
+
+
+<!-- İÇERİK -->
+<div class="iskur-container">
+    <div class="pad-top-10">
+        <div class="container" id="div-container">
+            <div class="row" id="div-row">
+                <div class="span12">
+                    <div id="ctl04_ctlMainContentPanel" style="width:100%;">
+	
+                    <div id="ctl04_ctlContentPanel" class="SectionPanel" style="width:100%;">
+		
+            <link href="/Assets/csspages/istihdam-acikisilanara.css?v=20230320" rel="stylesheet" />
+            <link href="/Assets/csspages/istihdam-acikisilan-paylas.css" rel="stylesheet" />
+            
+
+            
+            <div id="ctl04_divAcikIsAramaForm" class="well well-small">
+                <br />
+                <div class="container">
+                    
+                    <div class="row">
+                        <div class="span11" style="width: 92%">
+                            <input name="ctl04$ctlArananMetin2" type="text" id="ctl04_ctlArananMetin2" class="search-query mac-style" placeholder="Aradığınız pozisyon, meslek, nitelik, beceri, firma adını yazınız…" style="height:30px;width:100%;" />
+                        </div>
+                    </div>
+                    <br />
+
+                    <div class="row">
+                        <div class="span12">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">İşyeri Türü</div>
+                                    <div class="controls">
+                                        <label class="containerRadio bold">Özel Sektör
+                                          <input id="ctl04_ozelSektorRadio" type="radio" name="ctl04$IsyeriTuruRadios" value="ozelSektorRadio" checked="checked" />
+                                          <span class="checkmarkRadio"></span>
+                                        </label>
+                                        <label class="containerRadio bold">Kamu
+                                          <input id="ctl04_kamuRadio" type="radio" name="ctl04$IsyeriTuruRadios" value="kamuRadio" />
+                                          <span class="checkmarkRadio"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                        </div>
+                            </div>
+                        <div class="span6">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">İl</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlIl" id="ctl04_ctlIl" class="input-xlarge select2 WCHhider" onchange="javascript:IskurAjaxParameterComboBox_FecthDetails(this, ctl04_ctlIlce, &#39;PRMILCE&#39;, &#39;ILKAYITNO&#39;, &#39;True&#39;, &#39;--Tüm İlçeler--&#39;, &#39;ACIKLAMA&#39;, &#39;&#39;, &#39;KAYITNO&#39;, &#39;Iskur.Shared.Web.Controls.General.ListBoxes.IskurAjaxParameterComboBox&#39;, &#39;FetchDetails&#39;);">
+			<option selected="selected" value="">--T&#252;m İller--</option>
+			<option value="1">ADANA</option>
+			<option value="2">ADIYAMAN</option>
+			<option value="3">AFYONKARAHİSAR</option>
+			<option value="4">AĞRI</option>
+			<option value="68">AKSARAY</option>
+			<option value="5">AMASYA</option>
+			<option value="6">ANKARA</option>
+			<option value="7">ANTALYA</option>
+			<option value="75">ARDAHAN</option>
+			<option value="8">ARTVİN</option>
+			<option value="9">AYDIN</option>
+			<option value="10">BALIKESİR</option>
+			<option value="74">BARTIN</option>
+			<option value="72">BATMAN</option>
+			<option value="69">BAYBURT</option>
+			<option value="11">BİLECİK</option>
+			<option value="12">BİNG&#214;L</option>
+			<option value="13">BİTLİS</option>
+			<option value="14">BOLU</option>
+			<option value="15">BURDUR</option>
+			<option value="16">BURSA</option>
+			<option value="17">&#199;ANAKKALE</option>
+			<option value="18">&#199;ANKIRI</option>
+			<option value="19">&#199;ORUM</option>
+			<option value="20">DENİZLİ</option>
+			<option value="21">DİYARBAKIR</option>
+			<option value="81">D&#220;ZCE</option>
+			<option value="22">EDİRNE</option>
+			<option value="23">ELAZIĞ</option>
+			<option value="24">ERZİNCAN</option>
+			<option value="25">ERZURUM</option>
+			<option value="26">ESKİŞEHİR</option>
+			<option value="27">GAZİANTEP</option>
+			<option value="28">GİRESUN</option>
+			<option value="29">G&#220;M&#220;ŞHANE</option>
+			<option value="30">HAKKARİ</option>
+			<option value="31">HATAY</option>
+			<option value="76">IĞDIR</option>
+			<option value="32">ISPARTA</option>
+			<option value="34">İSTANBUL</option>
+			<option value="35">İZMİR</option>
+			<option value="46">KAHRAMANMARAŞ</option>
+			<option value="78">KARAB&#220;K</option>
+			<option value="70">KARAMAN</option>
+			<option value="36">KARS</option>
+			<option value="37">KASTAMONU</option>
+			<option value="38">KAYSERİ</option>
+			<option value="71">KIRIKKALE</option>
+			<option value="39">KIRKLARELİ</option>
+			<option value="40">KIRŞEHİR</option>
+			<option value="79">KİLİS</option>
+			<option value="41">KOCAELİ</option>
+			<option value="42">KONYA</option>
+			<option value="43">K&#220;TAHYA</option>
+			<option value="44">MALATYA</option>
+			<option value="45">MANİSA</option>
+			<option value="47">MARDİN</option>
+			<option value="33">MERSİN</option>
+			<option value="48">MUĞLA</option>
+			<option value="49">MUŞ</option>
+			<option value="50">NEVŞEHİR</option>
+			<option value="51">NİĞDE</option>
+			<option value="52">ORDU</option>
+			<option value="80">OSMANİYE</option>
+			<option value="53">RİZE</option>
+			<option value="54">SAKARYA</option>
+			<option value="55">SAMSUN</option>
+			<option value="56">SİİRT</option>
+			<option value="57">SİNOP</option>
+			<option value="58">SİVAS</option>
+			<option value="63">ŞANLIURFA</option>
+			<option value="73">ŞIRNAK</option>
+			<option value="59">TEKİRDAĞ</option>
+			<option value="60">TOKAT</option>
+			<option value="61">TRABZON</option>
+			<option value="62">TUNCELİ</option>
+			<option value="64">UŞAK</option>
+			<option value="65">VAN</option>
+			<option value="77">YALOVA</option>
+			<option value="66">YOZGAT</option>
+			<option value="67">ZONGULDAK</option>
+
+		</select>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">İlçe</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlIlce" id="ctl04_ctlIlce" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">--T&#252;m İl&#231;eler--</option>
+
+		</select>
+                                    </div>
+                                </div>
+                                <div id="ctl04_ulkeGeneliDiv" style="display: none;">
+                                    <div class="control-group">
+                                        <div class="control-label"></div>
+                                        <label class="controls contentBox">
+                                            <input id="ctl04_ulkeGeneliChk" type="checkbox" name="ctl04$ulkeGeneliChk" />
+                                            <span class="checkmark"></span>
+                                            <span style="font-size: 11px; font-weight: 600;">İkamet şartı gerektirmeyen ülke geneli ilanlar da listelensin.</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div id="ctl04_tercihEdilenIkametDiv" style="display: none;">
+                                    <div class="control-group">
+                                        <div class="control-label"></div>
+                                        <label class="controls contentBox">
+                                            <input id="ctl04_tercihEdilenIkametChk" type="checkbox" name="ctl04$tercihEdilenIkametChk" />
+                                            <span class="checkmark"></span>
+                                            <span style="font-size: 11px; font-weight: 600;">Arama sonucuna işverenin tercih ettiği ikamet illeri de eklensin.</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="span6">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">Meslek</div>
+                                    <div class="controls">
+                                        
+<script type="text/javascript">
+    jQuery(function ($) {
+        try {
+            if ($('script[src="/Assets/js/jquery-ui-1.10.4.custom.min.js"]').length == 0) {
+                var s = document.createElement("script");
+                s.type = "text/javascript";
+                s.src = "/Assets/js/jquery-ui-1.10.4.custom.min.js";
+                $("body").append(s);
+            }
+            if ($('link[href="/Assets/css/jquery-ui.min.css"]').length == 0) {
+                $("head").append('<link rel="stylesheet" href="/Assets/css/jquery-ui.min.css" type="text/css" />');
+            }
+        }
+        catch (err) {
+        }
+    });
+
+    function CallServer() {
+        __doPostBack('ctl04$ctlMeslek','')
+    }
+
+    function stripNonAlphaNumeric(string) {
+        var r = string.toLowerCase();
+        r = r.replace(new RegExp("[^A-z0-9şŞıİçÇöÖüÜĞğ,-/() ]", 'g'), "");
+        return r;
+    }
+
+    var initAutoComplete
+        = (function () {
+            $(function () {
+                $("#ctl04_ctlMeslek_ctlMeslek_TextBox").autocomplete({
+                    source: function (request, response) {
+
+                        var host = "";
+                        if (window.location.hostname == "localhost") {
+                            host = 'http://esube.iskur.gov.tr/';
+                            }
+                            else {
+                                host = window.location.protocol + "//" + window.location.host;
+                            }
+                        //var encodedterm = HtmlEncodeApi(request.term);
+                        $.ajax({
+                            url: host + "/api/meslekuzmanlikapi/meslekuzmanlik/" + stripNonAlphaNumeric(request.term),
+                            dataType: "json",
+                            success: function (data) {
+                                response($.map(data, function (item) {
+                                    return {
+                                        label: item.Meslek,
+                                        valueMeslek: item.PrmMeslekKayitNo,
+                                        valueMeslekUzmanlik: item.PrmMeslekUzmanlikKayitNo
+                                    }
+                                }));
+                            }
+                        });
+                    },
+                    autoFill: true,
+                    minLength: 3,
+                    delay: 500,
+                    select: function (event, ui) {
+                        $("#ctl04_ctlMeslek_ctlMeslek_TextBox").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_MeslekKayitNo").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_MeslekUzmanlikKayitNo").val("");
+                        if (ui.item) {
+                            if (ui.item.label) {
+                                $("#ctl04_ctlMeslek_ctlMeslek_TextBox").val(ui.item.label);
+                            }
+                            if (ui.item.valueMeslek) {
+                                $("#ctl04_ctlMeslek_ctlMeslek_MeslekKayitNo").val(ui.item.valueMeslek.toString());
+                            }
+                            if (ui.item.valueMeslekUzmanlik) {
+                                $("#ctl04_ctlMeslek_ctlMeslek_MeslekUzmanlikKayitNo").val(ui.item.valueMeslekUzmanlik.toString());
+                            }
+                        }
+
+                        CallServer();
+                        return false;
+                    },
+                    focus: function (event, ui) {
+                        $("#ctl04_ctlMeslek_ctlMeslek_TextBox").val(ui.item.label);
+                        return false;
+                    },
+                    change: function (event, ui) {
+                        $("#ctl04_ctlMeslek_ctlMeslek_HiddenField").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_MeslekKayitNo").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_MeslekUzmanlikKayitNo").val("");
+                        $("#ctl04_ctlMeslek_ctlMeslek_TextBox").val("");
+                        $("#ctl04_ctlMeslek_divMeslekUzmanlik").hide();
+                    },
+                    open: function () {
+                        $(this).removeClass("ui-corner-all").addClass("ui-corner-top");
+                    },
+                    close: function () {
+                        $(this).removeClass("ui-corner-top").addClass("ui-corner-all");
+                    },
+                    error: function (response) {
+                        alert(response.responseText);
+                    },
+                    failure: function (response) {
+                        alert(response.responseText);
+                    }
+                }).data("ui-autocomplete")._renderItem = function (ul, item) {
+                    var newText = String(item.label).replace(
+                        new RegExp(this.term, "gi"),
+                        "<span class='ui-state-highlight'>$&</span>");
+                    return $("<li></li>")
+                        .data("item.autocomplete", item)
+                        .append("<a>" + newText + "</a>")
+                        .appendTo(ul);
+                };
+            });
+        });
+        if (undefined === window.Sys) {
+            initAutoComplete();
+        }
+        else {
+            Sys.Application.add_load(function (s, e) {
+                initAutoComplete();
+            });
+        }
+</script>
+<input name="ctl04$ctlMeslek$ctlMeslek_TextBox" type="text" id="ctl04_ctlMeslek_ctlMeslek_TextBox" class="input-xxlarge select2" />
+
+<input type="hidden" name="ctl04$ctlMeslek$ctlMeslek_HiddenField" id="ctl04_ctlMeslek_ctlMeslek_HiddenField" />
+<input type="hidden" name="ctl04$ctlMeslek$ctlMeslek_MeslekKayitNo" id="ctl04_ctlMeslek_ctlMeslek_MeslekKayitNo" />
+<input type="hidden" name="ctl04$ctlMeslek$ctlMeslek_MeslekUzmanlikKayitNo" id="ctl04_ctlMeslek_ctlMeslek_MeslekUzmanlikKayitNo" />
+<span class="muted"><small>
+    <span id="ctl04_ctlMeslek_lbl">Üç Harf Giriniz.</span></small></span>
+
+
+                                    </div>
+                                    
+                                </div>
+                                <div id="divKamu" style="display: none">
+                                    <div class="control-group">
+                                        <div class="control-label">İlan Türü</div>
+                                        <div class="controls">
+                                            <select name="ctl04$ctlKisiselDurum" id="ctl04_ctlKisiselDurum" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">T&#252;m&#252;</option>
+			<option value="10">Engelli</option>
+			<option value="13">Eski H&#252;k&#252;ml&#252;</option>
+			<option value="9">Genel</option>
+			<option value="15">TMY (Terorle M&#252;cadelede Yaralanan)</option>
+
+		</select>
+                                        </div>
+                                    </div>
+                                    <div class="control-group">
+                                        <div class="control-label">Çalışma Periyodu</div>
+                                        <div class="controls">
+                                            <select name="ctl04$ctlCalismaPeryodu" id="ctl04_ctlCalismaPeryodu" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">T&#252;m&#252;</option>
+			<option value="2">Daimi</option>
+			<option value="1">Ge&#231;ici</option>
+
+		</select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div id="divOzel" style="display: none">
+                                    <div class="control-group">
+                                        <div class="control-label">Engelli</div>
+                                        <label class="controls contentBox">
+                                            <input id="ctl04_ctlEngelli" type="checkbox" name="ctl04$ctlEngelli" />
+                                            <span class="checkmark"></span>
+                                        </label>
+                                    </div>
+                                    <div class="control-group">
+                                        <div class="control-label">Çalışma Şekli</div>
+                                        <div class="controls">
+                                            <select name="ctl04$ctlCalismaSekli" id="ctl04_ctlCalismaSekli" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">T&#252;m&#252;</option>
+			<option value="2">Kısmi Zamanlı</option>
+			<option value="1">Tam Zamanlı</option>
+
+		</select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" data-toggle="collapse" data-target="#detayliArama" class="pull-right" style="position: relative; right: 30px; font-weight:600; font-size:15px;">Detaylı Arama</a><br />
+                    <br />
+                    <div class="row collapse" id="detayliArama">
+                        <div class="span6">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">Çalışma Yeri</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlCalismaYeri" id="ctl04_ctlCalismaYeri" class="input-xlarge select2 WCHhider" onchange="javascript:YerChanged();">
+			<option value=""></option>
+			<option selected="selected" value="1">Yurti&#231;i</option>
+			<option value="0">Yurtdışı</option>
+
+		</select>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">Ülke</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlUlke" id="ctl04_ctlUlke" disabled="disabled" class="aspNetDisabled input-xlarge select2 WCHhider" onchange="javascript:UlkeChanged();">
+			<option value=""></option>
+			<option value="68">AFGANİSTAN</option>
+			<option value="2">ALMANYA</option>
+			<option value="1">AMERİKA</option>
+			<option value="693">ANDORRA</option>
+			<option value="694">ANGOLA</option>
+			<option value="695">ANTİGUA VE BARBUDA</option>
+			<option value="696">ARJANTİN</option>
+			<option value="3">ARNAVUTLUK</option>
+			<option value="4">AVUSTRALYA</option>
+			<option value="5">AVUSTURYA</option>
+			<option value="6">AZERBAYCAN</option>
+			<option value="697">BAHAMALAR</option>
+			<option value="698">BAHREYN</option>
+			<option value="233">BANGLADEŞ</option>
+			<option value="699">BARBADOS</option>
+			<option value="132">BELARUS</option>
+			<option value="9">BEL&#199;İKA</option>
+			<option value="700">BELİZE</option>
+			<option value="701">BENİN</option>
+			<option value="0">BİLİNMİYOR</option>
+			<option value="7">BİRLEŞİK ARAP EMİRLİKLERİ</option>
+			<option value="702">BOLİVYA</option>
+			<option value="312">BOSNA HERSEK</option>
+			<option value="703">BOTSVANA</option>
+			<option value="704">BREZİLYA</option>
+			<option value="705">BRUNEİ  DARUSSELAM</option>
+			<option value="10">BULGARİSTAN</option>
+			<option value="706">BURKİNA FASO</option>
+			<option value="707">BURUNDİ</option>
+			<option value="708">BUTAN</option>
+			<option value="67">CEZAYİR</option>
+			<option value="113">CİBUTİ</option>
+			<option value="709">&#199;AD</option>
+			<option value="710">&#199;EK CUMHURİYETİ</option>
+			<option value="11">&#199;İN</option>
+			<option value="12">DANİMARKA</option>
+			<option value="806">DEMOKRATİK KONGO</option>
+			<option value="999">DİĞER &#220;LKELER</option>
+			<option value="711">DOĞU TİMOR</option>
+			<option value="712">DOMİNİK CUMHURİYETİ</option>
+			<option value="713">DOMİNİKA</option>
+			<option value="714">EKVATOR</option>
+			<option value="715">EKVATOR GİNESİ</option>
+			<option value="716">EL SALVADOR</option>
+			<option value="717">ENDONEZYA</option>
+			<option value="212">ERİTRE</option>
+			<option value="718">ERMENİSTAN</option>
+			<option value="719">ESTONYA</option>
+			<option value="152">ETİYOPYA</option>
+			<option value="70">FAS</option>
+			<option value="720">FİJİ</option>
+			<option value="721">FİLDİŞİ SAHİLİ</option>
+			<option value="722">FİLİPİNLER</option>
+			<option value="723">FİLİSTİN</option>
+			<option value="13">FİNLANDİYA</option>
+			<option value="14">FRANSA</option>
+			<option value="15">GABON</option>
+			<option value="724">GAMBİYA</option>
+			<option value="72">GANA</option>
+			<option value="292">GİNE</option>
+			<option value="725">GİNE-BİSSAU</option>
+			<option value="726">GRENADA</option>
+			<option value="792">GUATEMALA</option>
+			<option value="793">GUYANA</option>
+			<option value="16">G&#220;NEY AFRİKA</option>
+			<option value="794">G&#220;NEY KIBRIS</option>
+			<option value="807">G&#220;NEY KORE</option>
+			<option value="795">G&#220;NEY SUDAN</option>
+			<option value="61">G&#220;RCİSTAN</option>
+			<option value="796">HAİTİ</option>
+			<option value="69">HIRVATİSTAN</option>
+			<option value="172">HİNDİSTAN</option>
+			<option value="17">HOLLANDA</option>
+			<option value="797">HONDURAS</option>
+			<option value="18">HONGKONG</option>
+			<option value="19">IRAK</option>
+			<option value="20">İNGİLTERE</option>
+			<option value="21">İRAN</option>
+			<option value="60">İRLANDA</option>
+			<option value="22">İSPANYA</option>
+			<option value="23">İSRAİL</option>
+			<option value="24">İSVE&#199;</option>
+			<option value="25">İSVİ&#199;RE</option>
+			<option value="26">İTALYA</option>
+			<option value="799">İZLANDA</option>
+			<option value="800">JAMAİKA</option>
+			<option value="192">JAPONYA</option>
+			<option value="801">KAMBO&#199;YA</option>
+			<option value="232">KAMERUN</option>
+			<option value="28">KANADA</option>
+			<option value="352">KARADAĞ</option>
+			<option value="29">KATAR</option>
+			<option value="30">KAZAKİSTAN</option>
+			<option value="802">KENYA</option>
+			<option value="32">KIRGIZİSTAN</option>
+			<option value="803">KİRİBATİ</option>
+			<option value="804">KOLOMBİYA</option>
+			<option value="805">KOMOR</option>
+			<option value="33">KONGO</option>
+			<option value="332">KOSOVA</option>
+			<option value="809">KOSTA RİKA</option>
+			<option value="34">KUVEYT</option>
+			<option value="31">KUZEY KIBRIS</option>
+			<option value="808">KUZEY KORE</option>
+			<option value="810">K&#220;BA</option>
+			<option value="811">LAOS</option>
+			<option value="812">LESOTO</option>
+			<option value="813">LETONYA</option>
+			<option value="814">LİBERYA</option>
+			<option value="35">LİBYA</option>
+			<option value="815">LİHTENŞTAYN</option>
+			<option value="816">LİTVANYA</option>
+			<option value="36">L&#220;BNAN</option>
+			<option value="37">L&#220;KSEMBURG</option>
+			<option value="38">MACARİSTAN</option>
+			<option value="817">MADAGASKAR</option>
+			<option value="65">MAKEDONYA</option>
+			<option value="818">MALAVİ</option>
+			<option value="58">MALDİVLER</option>
+			<option value="39">MALEZYA</option>
+			<option value="73">MALİ</option>
+			<option value="40">MALTA</option>
+			<option value="819">MARŞAL ADALARI</option>
+			<option value="820">MAURİTİUS</option>
+			<option value="821">MEKSİKA</option>
+			<option value="66">MISIR</option>
+			<option value="822">MİKRONEZYA</option>
+			<option value="59">MOĞOLİSTAN</option>
+			<option value="372">MOLDOVA</option>
+			<option value="823">MONAKO</option>
+			<option value="252">MORİTANYA</option>
+			<option value="824">MOZAMBİK</option>
+			<option value="825">MYANMAR</option>
+			<option value="826">NAMİBYA</option>
+			<option value="827">NAURU</option>
+			<option value="56">NEPAL</option>
+			<option value="828">NİJER</option>
+			<option value="41">NİJERYA</option>
+			<option value="829">NİKARAGUA</option>
+			<option value="42">NORVE&#199;</option>
+			<option value="830">ORTA AFRİKA</option>
+			<option value="43">&#214;ZBEKİSTAN</option>
+			<option value="44">PAKİSTAN</option>
+			<option value="831">PALAU</option>
+			<option value="45">PANAMA</option>
+			<option value="832">PAPUA YENİ GİNE</option>
+			<option value="833">PARAGUAY</option>
+			<option value="834">PERU</option>
+			<option value="57">POLONYA</option>
+			<option value="835">PORTEKİZ</option>
+			<option value="46">ROMANYA</option>
+			<option value="836">RUANDA</option>
+			<option value="47">RUSYA</option>
+			<option value="840">SAINT VINCENT VE GRENADİNLER</option>
+			<option value="837">SAİNT KİTTS VE NEVİS</option>
+			<option value="839">SAİNT LUCİA</option>
+			<option value="841">SAMOA</option>
+			<option value="842">SAN MARİNO</option>
+			<option value="843">SAO TOME VE PRİNCİPE</option>
+			<option value="844">SENEGAL</option>
+			<option value="845">SEYŞELLER</option>
+			<option value="846">SIERRA LEONE</option>
+			<option value="193">SIRBİSTAN</option>
+			<option value="847">SİNGAPUR</option>
+			<option value="892">SLOVAKYA</option>
+			<option value="848">SLOVENYA</option>
+			<option value="849">SOLOMON ADALARI</option>
+			<option value="594">SOMALİ</option>
+			<option value="850">SRİ LANKA</option>
+			<option value="64">SUDAN</option>
+			<option value="851">SURİNAM</option>
+			<option value="92">SURİYE</option>
+			<option value="48">SUUDİ ARABİSTAN</option>
+			<option value="852">SVAZILAND</option>
+			<option value="853">ŞİLİ</option>
+			<option value="71">TACİKİSTAN</option>
+			<option value="992">TANZANYA BİRLEŞİK CUMHURİYETİ</option>
+			<option value="63">TATARİSTAN</option>
+			<option value="50">TAYLAND</option>
+			<option value="51">TAYVAN</option>
+			<option value="893">TOGO</option>
+			<option value="854">TONGA</option>
+			<option value="855">TRİNİDAD VE TOBAGO</option>
+			<option value="112">TUNUS</option>
+			<option value="856">TUVALU</option>
+			<option selected="selected" value="8">T&#220;RKİYE</option>
+			<option value="52">T&#220;RKMENİSTAN</option>
+			<option value="593">UGANDA</option>
+			<option value="53">UKRAYNA</option>
+			<option value="54">UMMAN</option>
+			<option value="857">URUGUAY</option>
+			<option value="55">&#220;RD&#220;N</option>
+			<option value="858">VANUATU</option>
+			<option value="859">VATİKAN</option>
+			<option value="272">VENEZUELA</option>
+			<option value="861">VİETNAM</option>
+			<option value="27">YEMEN</option>
+			<option value="62">YENİ ZELLANDA</option>
+			<option value="862">YEŞİL BURUN</option>
+			<option value="49">YUGOSLAVYA</option>
+			<option value="392">YUNANİSTAN</option>
+			<option value="863">ZAMBİYA</option>
+			<option value="864">ZİMBABVE</option>
+
+		</select>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">İlan No</div>
+                                    <div class="controls">
+                                        <input name="ctl04$ctlIsgucuIstemiNo" type="text" maxlength="11" id="ctl04_ctlIsgucuIstemiNo" class="span3" onkeypress="NumericBox_NS_AddNumericItem(event, &#39;ctl04_ctlIsgucuIstemiNo&#39;, false, false, -1, &#39;,&#39;, -1);" onchange="NumericBox_NS_ctl04_ctlIsgucuIstemiNo(event)" onpaste="NumericBox_NS_PasteNumericItem(event)" style="font-size:Medium;" /><script language="javascript">
+var NumericBox_NS_ctl04_ctlIsgucuIstemiNo_OldVal = '';
+function NumericBox_NS_ctl04_ctlIsgucuIstemiNo(e) {
+	var re = /^[-]?\d{1}?$/;
+		NumericBox_NS_ctl04_ctlIsgucuIstemiNo_OldVal = e.target.value;
+}
+</script>
+<script language="javascript">
+var NumericBox_IE_ctl04_ctlIsgucuIstemiNo_OldVal = '';
+function NumericBox_IE_ctl04_ctlIsgucuIstemiNo(e) {
+	var re = /^[-]?\d{1}?$/;
+	if(re.test(e.target.value) || e.target.value.length == 0)
+		NumericBox_IE_ctl04_ctlIsgucuIstemiNo_OldVal = e.target.value;
+	else
+		e.target.value = NumericBox_IE_ctl04_ctlIsgucuIstemiNo_OldVal;
+}
+</script>
+
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">İlan Tarihi</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlIlanTarihi" id="ctl04_ctlIlanTarihi" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="1">T&#252;m&#252;</option>
+			<option value="2">Son 24 Saat</option>
+			<option value="3">Son 1 Hafta</option>
+			<option value="4">Son 15 G&#252;n</option>
+
+		</select>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="span6">
+                            <div class="form-horizontal">
+                                <div class="control-group">
+                                    <div class="control-label">Vardiya</div>
+                                    <label class="controls contentBox">
+                                        <input id="ctl04_ctlVardiya" type="checkbox" name="ctl04$ctlVardiya" />
+                                        <span class="checkmark"></span>
+                                    </label>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">İşyeri Ünvanı</div>
+                                    <div class="controls" align="left">
+                                        <input name="ctl04$ctlIsyeriUnvan" type="text" maxlength="255" id="ctl04_ctlIsyeriUnvan" class="input-xlarge" />
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <div class="control-label">Öğrenim Durumu</div>
+                                    <div class="controls">
+                                        <select name="ctl04$ctlOgrenimDurum" id="ctl04_ctlOgrenimDurum" class="input-xlarge select2 WCHhider">
+			<option selected="selected" value="">T&#252;m&#252;</option>
+			<option value="5">Okur Yazar Olmayan</option>
+			<option value="6">Okur Yazar</option>
+			<option value="8">İlkokul</option>
+			<option value="4">İlk&#246;ğretim</option>
+			<option value="3">Orta&#246;ğretim (Lise ve Dengi)</option>
+			<option value="7">&#214;nlisans</option>
+			<option value="1">Lisans</option>
+			<option value="2">Y&#252;ksek Lisans</option>
+			<option value="10">Doktora</option>
+
+		</select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="ctl04_kamuRehberiDiv" style="display: inline-block;">
+                <label>Kamu ilanlarına başvuru rehberine ulaşmak için <strong><a href="https://statik.iskur.gov.tr/docs/kamu_isci_ilanlarina_basvuru_rehberi.pdf" target="_blank" id="kamuRehberAhref">tıklayınız.</a></strong></label>
+            </div>
+               <div class="btn-group pull-right" style="margin-left:6px;">
+                    
+    
+                    <ul class="dropdown-menu" style="position:absolute; z-index:999; min-width:300px; white-space:nowrap; ">
+                        <li style="width:100%;">
+                            <a id="ctl04_lnkAday" class="dropdown-item" href="javascript:__doPostBack(&#39;ctl04$lnkAday&#39;,&#39;&#39;)" style="display:block; width:92%; padding:6px 12px; font-size:13px; white-space:nowrap;">Benzer Adayların Baktığı İlanlar </a>
+                        </li>
+                        <li style="width:100%;">
+                            <a id="ctl04_lnkIlan" class="dropdown-item" href="javascript:__doPostBack(&#39;ctl04$lnkIlan&#39;,&#39;&#39;)" style="display:block; width:92%; padding:6px 12px; font-size:13px; white-space:nowrap;">Baktıklarınıza Benzer İlanlar</a>
+                        </li>
+                    </ul>
+                </div>
+            <div id="ctl04_divAcikIsAramaPageCommand" class="pull-right" style="margin-bottom: 15px;">
+                <span id="ctl04_ctlAcikIsPageCommand"><table cellspacing="0" cellpadding="0" GrupBilgisi="Açık İş İlanları" style="border-collapse:collapse;">
+			<tr valign="middle" style="height:25px;">
+				<td style="height:15px;"><table cellspacing="0" cellpadding="0" style="border-collapse:collapse;">
+					<tr>
+						<td><div id="ctl04_ctlAcikIsPageCommand_Search">
+							<a id="ctl04_ctlAcikIsPageCommand_CommandItem_Search" class="margin-left-5 btn btn-primary btn-small" href="javascript:__doPostBack(&#39;ctl04$ctlAcikIsPageCommand$CommandItem_Search&#39;,&#39;&#39;)"><span> Ara</span></a>
+						</div></td><td><div id="ctl04_ctlAcikIsPageCommand_ClearUI">
+							<a id="ctl04_ctlAcikIsPageCommand_CommandItem_ClearUI" class="margin-left-5 btn btn-info btn-small" href="javascript:__doPostBack(&#39;ctl04$ctlAcikIsPageCommand$CommandItem_ClearUI&#39;,&#39;&#39;)"><span> Temizle</span></a>
+						</div></td>
+					</tr>
+				</table></td>
+			</tr>
+		</table></span>
+            </div>
+            <div id="divAcikIsAramaGrid">
+                  <input type="hidden" name="ctl04$hdnAI" id="ctl04_hdnAI" />
+                <div>
+
+		</div>
+                <div class="text-center" style="margin-top: 10px;">
+                    <span id="ctl04_ctlDataPagerDetay"></span>
+                </div>
+            </div>
+            <div id="modalAcikIsArama" class="modal hide"    aria-hidden="true">
+                <div class="modal-header" align="center" style="background-color: #033251; color: #FFFFFF;">
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true" style="color: #FFFFFF">×</button>
+                    <h5>Arama Kaydet</h5>
+                </div>
+                <div class="modal-body" align="center">
+                    <p>
+                        Yaptığınız arama kriterlerini kaydederek kayıtlı aramalarım listesinden istediğiniz zaman arama yapabilirsiniz.                       
+                    </p>
+                    <br />
+                    <p>
+                        <input name="ctl04$ctlAramaKayitAdi2" type="text" maxlength="20" id="ctl04_ctlAramaKayitAdi2" class="TXT" placeholder="Arama Adını Giriniz" /><span class="REQUIRED">*</span>
+                        <br />
+                        <span id="ctl04_RegularExpressionValidator1" style="color:Red;display:none;">Arama Kayıt adı en az 3 en fazla 20 karakter olmalıdır.</span>
+                        <br />
+                        <span id="ctl04_RequiredFieldValidator1" style="color:Red;display:none;">Kayıt adı giriniz.</span>
+                    </p>
+                </div>
+                <div class="modal-footer" align="center" style="background-color: #033251; color: #FFFFFF;">
+                    <input type="submit" name="ctl04$ctlAramaKaydet" value="Kaydet" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl04$ctlAramaKaydet&quot;, &quot;&quot;, true, &quot;aramaKayit&quot;, &quot;&quot;, false, false))" id="ctl04_ctlAramaKaydet" class="btn" class="btn btn-warning" />
+                    <button type="button" class="btn btn-default" data-dismiss="modal">İptal</button>
+
+                </div>
+            </div>
+            <div id="modalAcikIsDetay" class="modal hide" aria-hidden="true" style="height: auto">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" style="color: #FFFFFF"><span aria-hidden="true">X</span></button>
+
+                    <h5 class="modal-title" id="myModalLabel" style="text-align: center"><span class="fa-solid fa-briefcase fa-1x" data-toggle="tooltip"></span>&nbsp;&nbsp;İş İlan Detayı</h5>
+                </div>
+                <div class="modal-body" align="center">
+                    <div id="fountainG" style="display: none;">
+                        <img src="../Assets/img/loading2.gif" />
+                    </div>
+                    <div id="detayText" style="display: none;"></div>
+                    <hr />
+                    <div id="popGenelSartlar" style="display: none;"></div>
+                </div>
+            </div>
+
+
+            <div id="mobileShareSheet" class="mobile-share-sheet">
+                <div class="sheet-content">
+
+                    <div class="sheet-header">
+                        Paylaş
+                    <span class="sheet-close">X</span>
+                    </div>
+
+                    <div class="sheet-grid">
+                        <a class="sheet-item share-copy"><i class="fa-solid fa-copy fa-2xl"></i><span class="sheet-text">Bağlantı Kopyala</span></a>
+                        <a class="sheet-item share-mail"><i class="fa-solid fa-envelope fa-2xl"></i><span class="sheet-text">E-posta</span></a>
+                        <a class="sheet-item share-sms"><i class="fa-solid fa-comment-dots fa-2xl"></i><span class="sheet-text">Mesaj</span></a>
+                        <a class="sheet-item share-wa"><i class="fa-brands fa-whatsapp fa-2xl"></i><span class="sheet-text">WhatsApp</span></a>
+                        <a class="sheet-item share-li"><i class="fa-brands fa-linkedin fa-2xl"></i><span class="sheet-text">LinkedIn</span></a>
+                        <a class="sheet-item share-x"><i class="fa-brands fa-x-twitter fa-2xl"></i><span class="sheet-text">X</span></a>
+                        <a class="sheet-item share-fb"><i class="fa-brands fa-facebook fa-2xl"></i><span class="sheet-text">Facebook</span></a>
+                    </div>
+
+                </div>
+            </div>
+
+            <script src="/Assets/jspages/istihdam-acikisilanara.js?v=20260808" type="text/javascript"></script>
+
+        
+	</div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- İÇERİK SON-->
+
+
+<br />
+<br />
+<div id="modalIP" class="modal hide fade" tabindex="-1" role="dialog" aria-labelledby="modalIPLabel" aria-hidden="true">
+    <div class="modal-body">
+        <ul><li>[<b>2</b>] 17259</li><li>[<b>U</b>] 52.154.19.231</li><li>[<b>V</b>] 2026.12.17.2101</li><li>[<b>VK</b>] a25bb657</li></ul>
+    </div>
+    <div class="modal-footer">
+        <button class="btn" data-dismiss="modal" aria-hidden="true">Kapat</button>
+    </div>
+</div>
+<div class="iskur-fixed-footer jumbotron">
+    <div class="container">
+        <div class="row">
+            <div class="iskur-footer-left">
+                <div class="span6">
+                    <div class="muted">
+                        Türkiye İş Kurumu <a href="#modalIP" role="button" data-toggle="modal">©</a>
+                        <span class="iskur-footer-ip" id="divIP" style="display: none;">&nbsp;&nbsp;
+                        </span> 2026
+                    </div>
+                </div>
+            </div>
+            <div class="iskur-footer-right">
+                <div class="span6">
+                    <div id="ctl04_ctlPageFooter_ctlGeneralInformation_ctlTbl">
+    <div id="ctl04_ctlPageFooter_ctlGeneralInformation_ctlPanel">
+	
+    <a class='birim-degistir' href="/UserSignUp.aspx"></a>&nbsp;&nbsp;İşveren ya da iş arayan olarak <a href="/">kayıt olun</a> / <a href="/">giriş yapın</a><br />
+</div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        
+    
+<script type="text/javascript">
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("ctl04_RegularExpressionValidator1"), document.getElementById("ctl04_RequiredFieldValidator1"));
+//]]>
+</script>
+
+<script type="text/javascript">
+//<![CDATA[
+var ctl04_RegularExpressionValidator1 = document.all ? document.all["ctl04_RegularExpressionValidator1"] : document.getElementById("ctl04_RegularExpressionValidator1");
+ctl04_RegularExpressionValidator1.controltovalidate = "ctl04_ctlAramaKayitAdi2";
+ctl04_RegularExpressionValidator1.errormessage = "Arama Kayıt adı en az 3 en fazla 20 karakter olmalıdır.";
+ctl04_RegularExpressionValidator1.display = "Dynamic";
+ctl04_RegularExpressionValidator1.validationGroup = "aramaKayit";
+ctl04_RegularExpressionValidator1.evaluationfunction = "RegularExpressionValidatorEvaluateIsValid";
+ctl04_RegularExpressionValidator1.validationexpression = "^[\\s\\S]{3,20}$";
+var ctl04_RequiredFieldValidator1 = document.all ? document.all["ctl04_RequiredFieldValidator1"] : document.getElementById("ctl04_RequiredFieldValidator1");
+ctl04_RequiredFieldValidator1.controltovalidate = "ctl04_ctlAramaKayitAdi2";
+ctl04_RequiredFieldValidator1.errormessage = "Kayıt adı giriniz.";
+ctl04_RequiredFieldValidator1.display = "Dynamic";
+ctl04_RequiredFieldValidator1.validationGroup = "aramaKayit";
+ctl04_RequiredFieldValidator1.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+ctl04_RequiredFieldValidator1.initialvalue = "";
+//]]>
+</script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+document.head.innerHTML += "<meta name='viewport' content='width=device-width, initial-scale=1.0'/>";var MessageBox_ctl04_ctlMessageBox_divContainer = new JsMessageBox('ctl04_ctlMessageBox_divContainer'); var MessageBox_ctl04_ctlMessageBox_divContainer_Ext = new JsMessageBoxExtensions(MessageBox_ctl04_ctlMessageBox_divContainer);
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        
+document.getElementById('ctl04_RegularExpressionValidator1').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl04_RegularExpressionValidator1'));
+}
+
+document.getElementById('ctl04_RequiredFieldValidator1').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl04_RequiredFieldValidator1'));
+}
+//]]>
+</script>
+</form>
+    <script src="../Assets/js/modernizr.js"></script>
+</body>
+</html>
+<div id="waitDialog" style="z-index:2000;position:absolute;top:0px;left:0px;width:0px;height:0px;background-color:transparent;background-color:#000000;display:block;opacity:.7;filter:alpha(opacity=70);-moz-opacity:0.70;">
+
+</div><div id="waitDialogContainer" style="position:absolute;z-index:2001;top:0px;left:0px;width:300px;height:200px;display:none;padding:0px;">
+	<div id="waitDialogInner" style="width:100%;height:100%;">
+		<div align="center"><img src="../assets/img/wait-white-black.gif"></img></div></div>
+	</div>
+</div>
