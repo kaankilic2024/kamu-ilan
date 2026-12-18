@@ -29,3 +29,4 @@ for name, u in [("kk_gov", "https://kariyerkapisi.gov.tr/"), ("kk_isealim_gov", 
                 ("kk_www", "https://www.kariyerkapisi.gov.tr/"), ("sbb_kamuilan", "https://kamuilan.sbb.gov.tr/"),
                 ("osym_duyuru", "https://www.osym.gov.tr/TR,8789/duyurular.html")]:
     get(name, u)
+# r3
