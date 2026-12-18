@@ -1,0 +1,4 @@
+STATUS 403
+URL https://www.ilan.gov.tr/api/api/services/app/Ad/AdsByFilter
+CT None
+
